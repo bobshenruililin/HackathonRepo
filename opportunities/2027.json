@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "0.1-draft",
+  "description": "Proposed upcoming opportunity seed; not the canonical historical catalog. Public event facts only.",
+  "records": [
+    {
+      "id": "gs1-iot-data-2027",
+      "name": "IoT Data Hackathon 2027",
+      "organiser": "GS1 Hong Kong with Cyberport and HKSTP",
+      "city": "Hong Kong",
+      "format": "in-person",
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "timezone": "Asia/Hong_Kong",
+      "deadline": "2026-12-20",
+      "deadlineTime": null,
+      "status": "open",
+      "team": "Student teams up to six; all tertiary students; at least one studying at a Hong Kong tertiary institution",
+      "fee": "free",
+      "travelSupport": null,
+      "notes": "Kick-off 8 Jan tentative; initial proposal 15 Feb.",
+      "sources": [
+        "https://www.gs1hk.org/iotdatahackathon",
+        "https://ec.hkust.edu.hk/events/iot-data-hackathon-2027"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "cyberport-ai-agent-2027",
+      "name": "Hong Kong AI Agent Challenge",
+      "organiser": "Cyberport and partners",
+      "city": "Hong Kong",
+      "format": "competition",
+      "start": null,
+      "end": null,
+      "timezone": "Asia/Hong_Kong",
+      "deadline": "2027-01-03",
+      "deadlineTime": null,
+      "status": "open",
+      "team": "Individuals or teams of up to five",
+      "fee": null,
+      "travelSupport": null,
+      "notes": "Final in March 2027; exact dates unknown. Register before proposal email submission; allow time for application ID.",
+      "sources": [
+        "https://www.cyberport.hk/en/news/hong-kong-ai-agent-challenge-agents-in-actions/",
+        "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "hk-techathon-plus-11",
+      "name": "Hong Kong Techathon+ 11th Edition",
+      "organiser": "HKSTP and university partners",
+      "city": "Hong Kong",
+      "format": "in-person",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "timezone": "Asia/Hong_Kong",
+      "deadline": "2027-01-11",
+      "deadlineTime": "23:59",
+      "status": "open",
+      "team": "No solo entries; form a team in portal",
+      "fee": null,
+      "travelSupport": null,
+      "notes": "Submit 10–20-page pitch deck; shortlist on 25 Jan.",
+      "sources": [
+        "https://hktechathon.com/en/site/join",
+        "https://ec.hkust.edu.hk/events/hong-kong-techathon-11th-edition"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "hackbridge-nexus-2027",
+      "name": "Hackbridge × neXus AI Hackathon",
+      "organiser": "neXus and Hackbridge student societies",
+      "city": "Guangzhou",
+      "format": "in-person",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "timezone": "Asia/Shanghai",
+      "deadline": null,
+      "deadlineTime": null,
+      "status": "open",
+      "team": "University students of any major, teams of 3–5",
+      "fee": null,
+      "travelSupport": "Cambridge Award winners advertised as receiving flights and accommodation for final",
+      "notes": "Confirm closing date and Cambridge final timing directly.",
+      "sources": [
+        "https://nexushk.tech/university"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "pennapps-xxvii",
+      "name": "PennApps XXVII",
+      "organiser": "PennApps, University of Pennsylvania",
+      "city": "Philadelphia",
+      "format": "in-person",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "timezone": "America/New_York",
+      "deadline": "2027-01-06",
+      "deadlineTime": null,
+      "status": "open",
+      "team": "High school, undergraduate and graduate students; teams of 2–4 or solo",
+      "fee": "free for accepted students",
+      "travelSupport": null,
+      "notes": "Priority deadline passed; regular applications remain open.",
+      "sources": [
+        "https://pennapps.com/",
+        "https://careerservices.fas.harvard.edu/events/2026/12/06/pennapps-xxvii-hackathon-priority-application-deadline/"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "treehacks-2027",
+      "name": "TreeHacks 2027",
+      "organiser": "Stanford TreeHacks",
+      "city": "Stanford",
+      "format": "in-person",
+      "start": "2027-02-12",
+      "end": "2027-02-14",
+      "timezone": "America/Los_Angeles",
+      "deadline": "2026-11-02",
+      "deadlineTime": "23:59",
+      "status": "unknown",
+      "team": "College students; confirm current portal requirements",
+      "fee": null,
+      "travelSupport": "Organiser advertises travel support; verify individual terms",
+      "notes": "Archived organiser social announcement reports extended general deadline of 2 Nov; homepage still advertises Apply Now. Treat as likely closed; ask about late or waitlist places.",
+      "sources": [
+        "https://treehacks.com/?from=AppAgg.com",
+        "https://www.nitter.cf/hackwithtrees"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "mit-reality-hack-2027",
+      "name": "Reality Hack at MIT",
+      "organiser": "Reality Hack at MIT",
+      "city": "Cambridge, MA",
+      "format": "in-person",
+      "start": "2027-01-28",
+      "end": "2027-02-01",
+      "timezone": "America/New_York",
+      "deadline": "2026-12-24",
+      "deadlineTime": null,
+      "status": "open",
+      "team": "Teams form onsite; individual applicants",
+      "fee": "free",
+      "travelSupport": "Reality Scholars, conditional for accepted participants",
+      "notes": "No project development before official hacking period.",
+      "sources": [
+        "https://www.realityhackatmit.com/faqs",
+        "https://www.realityhackatmit.com/rules"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "postman-anthropic-agents-2027",
+      "name": "Agents & APIs Hackathon — Postman × Anthropic",
+      "organiser": "Postman × Anthropic",
+      "city": "San Francisco",
+      "format": "in-person",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "timezone": "America/Los_Angeles",
+      "deadline": null,
+      "deadlineTime": null,
+      "status": "unknown",
+      "team": null,
+      "fee": null,
+      "travelSupport": null,
+      "notes": "Listed on organiser calendar; registration availability and rules not directly verified.",
+      "sources": [
+        "https://collections-and-private-api-network-pages.www.postman-beta.com/events/",
+        "https://luma.com/anthropic-postman-SF-hackathon"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "start-hack-2027",
+      "name": "START Hack 2027",
+      "organiser": "START Global",
+      "city": "St. Gallen",
+      "format": "in-person",
+      "start": "2027-03-17",
+      "end": "2027-03-19",
+      "timezone": "Europe/Zurich",
+      "deadline": "2027-02-28",
+      "deadlineTime": null,
+      "status": "open",
+      "team": null,
+      "fee": null,
+      "travelSupport": null,
+      "notes": "Hacker badge includes START Summit access; verify travel terms.",
+      "sources": [
+        "https://www.startglobal.org/start-hack"
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "hsil-taiwan-2027",
+      "name": "Harvard HSIL Hackathon — Taiwan Hub",
+      "organiser": "Harvard HSIL and NTU HEAL with local partners",
+      "city": "Taipei",
+      "format": "in-person",
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "timezone": "Asia/Taipei",
+      "deadline": "2027-03-07",
+      "deadlineTime": null,
+      "status": "open",
+      "team": "Age 15+; recommended teams of 3–5 or apply solo",
+      "fee": "free",
+      "travelSupport": "No travel or accommodation coverage",
+      "notes": "Taipei hub dates and deadline differ from global timeline; apply by 30 Jan as a precaution.",
+      "sources": [
+        "https://www.hsilhackathontaiwan.com/en/",
+        "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/"
+      ],
+      "verifiedOn": "2026-12-10"
+    }
+  ]
+}
